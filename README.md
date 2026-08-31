@@ -28,7 +28,7 @@ for fuzzy searching, and `cd`s to whatever you pick.
 ## Installation
 
 ```sh
-ya pkg add Junker/zsh-z.yazi
+ya pkg add Junker/zsh-z
 ```
 
 ## Usage
