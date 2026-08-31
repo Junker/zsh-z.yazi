@@ -11,9 +11,9 @@ for fuzzy searching, and `cd`s to whatever you pick.
 ```text
 > zsh-z
 ┌──────────────────────────────────────────────────────────────────┐
-│ zsh-z> zoto                                                      │
+│ zsh-z> yazi                                                      │
 │   /projects/zsh-z.yazi                                           │
-│   /home/user/.config/backup                                      │
+│   /home/.config/yazi                                             │
 │   ...                                     (bottom 30% preview)   │
 └──────────────────────────────────────────────────────────────────┘
 ```
